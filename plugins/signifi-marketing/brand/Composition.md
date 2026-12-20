@@ -20,7 +20,7 @@ If you can't, the content isn't ready: split it into two views or cut it.
 
 ## 2. Groups of 1, 2, 3 or 5
 
-Content comes in groups the eye can count at a glance:
+Prefer groups the eye can count at a glance. This is a strong preference, not a ban: when the content really comes in another number, keep it and give it a layout built for that number.
 
 | Count | Use for |
 | --- | --- |
@@ -29,7 +29,7 @@ Content comes in groups the eye can count at a glance:
 | **3** | Pillars, features, steps or phases, contact methods |
 | **5** | Timelines and milestones |
 
-- Avoid **4, 7 and 8**. Merge, split or cut until the content fits a valid group. Six works only as two clear rows of 3.
+- Before using **4, 6, 7 or 8**, try to merge, split or cut to a preferred group. If the number is real (four results, six products), use a layout made for it: four as one clear row, six as two clear rows of 3. Seven and eight belong in navigation only.
 - Lists longer than 5 are for navigation only (agenda, contents, a site's footer links): single-line rows, 8 at most.
 - **Same structure for every item in a group:** label → short title → 1–3 lines of body, in the same order, at the same length, with the same image size.
 
@@ -42,7 +42,7 @@ Content comes in groups the eye can count at a glance:
   - **50 / 50**: image half, text half (or two panels on different grounds).
   - **60 / 40**: large image with a text column.
   - **2/3 + 1/3**: a list or timeline with a tall image beside it.
-- **Margins scale with the canvas:** about 7% of the width at the sides and 12–15% of the height top and bottom on slides; at least `space-6` (40px) on desktop web, `space-4` on mobile. **Signifi:** 40px is the minimum edge for page furniture (logo, page number). Headlines and body sit inside the wider content margin.
+- **Margins scale with the canvas:** about 7% of the width at the sides and 12–15% of the height top and bottom on slides; at least `space-6` (40px) on desktop web, `space-4` on mobile. **Signifi:** 40px is the minimum edge for page furniture (the logo). Headlines and body sit inside the wider content margin.
 - **Only images bleed.** Photos and color blocks may run to one or more edges; text never does.
 - **Alignment:** left-aligned by default. Centre only single-focus views (a closing statement, an offer card). Right-align only text that sits against a left image.
 - **Vertical rhythm:** title block at the top, content anchored at the bottom or vertically centred. Leave at least 1.5× the headline size between headline and content. **Signifi:** never less than `space-6` (40px).
@@ -55,10 +55,12 @@ Content comes in groups the eye can count at a glance:
 
 ## 5. Color rhythm
 
+**Slides:** themes and their rhythm are set in `Presentations.md` (Themes) and nowhere else. The rules below are for web pages and brochures.
+
 - Grounds stay light and calm: `surface`, `surface-alt`, `surface-raised`. Alternate them between consecutive views so no two neighbours look identical.
 - **The accent covers about 10% of a content view or less**: one highlight, one action, one graphic element.
-- **Full-color views are the high points:** a Calm Red panel or Premium Black ground is for covers, section openers, the closing slide and web hero or CTA bands. That's at most one per view, and never two in a row.
-- **A dark content view is an occasional emphasis.** A content slide or section may take a Premium Black ground to stress one thing (a statement, a quote, one big number). Never two dark content views in a row, and never one next to a dark or red cover, opener or closing; where that would happen, use the light variant. Calm Red stays on covers, openers, closings and CTA bands.
+- **Full-color views are the high points:** a Calm Red panel or Premium Black ground is for covers, web hero and CTA bands. That's at most one per view, and never two in a row.
+- **A dark content view is an occasional emphasis.** A section or panel may take a Premium Black ground to stress one thing (a statement, a quote, one big number). Never two dark views in a row. Calm Red stays on covers, hero and CTA bands.
 - Check contrast on every ground: body text 4.5:1 or better (see the README's accessibility notes).
 
 ## 6. Imagery
@@ -77,7 +79,7 @@ Minimal views stay complete because the detail moves one step away rather than d
 
 | Format | The view shows | The detail lives in |
 | --- | --- | --- |
-| Slides | The one idea | **Speaker notes** for every slide: key message, 2–3 talking points, the source of any number, a one-line transition, a time estimate |
+| Slides | The one idea | **Speaker notes** for every slide (format: `Presentations.md`, Speaker notes) |
 | Website | The claim and proof | An expandable panel, a "Learn more" link to a detail page, or a downloadable spec sheet |
 | Brochure | Headline, stats, benefits | The spec sheet or back page: dimensions, capacity, integrations, certifications |
 
@@ -85,7 +87,7 @@ Anything cut while applying §1–2 (extra bullets, extra items, caveats) goes i
 
 ## 8. Section patterns
 
-**Slides:** the slide layouts are defined in `slides/LAYOUTS.md` and nowhere else. Pick a layout ID there; the purposes below map to these IDs: opener → `cover`, `section-opener`; statement → `statement`; comparison → `compare-2`; pillars → `feature-3`, `feature-6`; stats → `stat-trio`; single big number → `stat-hero`; process → `process-3`; timeline → `timeline-5`; product → `product`; quote or proof → `quote`, `case-study`; partners → `logo-strip`; closing → `closing`.
+**Slides:** the slide layouts are defined in `slides/LAYOUTS.md`, and the guide to choosing one is in `Presentations.md` (Choosing a layout). The table below is for web sections and brochure panels only.
 
 **Web sections and brochure panels:** pick a pattern by what the view must do. A web section is a full-width band, content in the 12-column grid, stacking to one column on mobile. Vary patterns and grounds from one view to the next.
 
@@ -109,11 +111,11 @@ Type styles for each format are in **Web** and **Brochures**. If no pattern fits
 ## 9. Checklist
 
 - Each view has one idea, and its headline says it in 6 words or fewer (quoted brand statements excepted).
-- Every group has 1, 2, 3 or 5 items (navigation lists 8 or fewer), with matching structure and length.
+- Groups are 1, 2, 3 or 5 items where the content allows (navigation lists 8 or fewer), with matching structure and length.
 - No text block runs over about 40 words; nothing is shrunk below body size.
 - About 40–50% whitespace, one dominant visual, at most 3 type sizes.
 - Only images and color blocks bleed; margins are respected.
-- The accent covers about 10% of the view or less; full-color grounds appear on openers, closers and CTA bands, plus the occasional dark content view, and never twice in a row.
+- The accent covers about 10% of the view or less; full-color grounds appear on covers, hero and CTA bands, plus the occasional dark view, and never twice in a row (slides: `Presentations.md`).
 - Consecutive views vary in pattern and ground.
 - All imagery follows one art direction. Placeholders are labelled, and every photo is Signifi's own or the user's.
 - The detail layer exists: speaker notes, a detail page or a spec sheet.

@@ -2,7 +2,7 @@
 
 Default slide orders for each kind of Signifi deck. Each is a list of layout IDs from `LAYOUTS.md`, with each slide's job. A brief picks **one structure** (this file) and **one style** (`STYLES.md`); the lead's `outline.md` starts from that structure, keeps the IDs, and adds or drops the optional slides.
 
-The deck types follow the sales phases and stages in `knowledge/sales-process/sales-process-icp.md`. Every structure keeps the reference narrative: problem → solution → proof → decision → appendix, trimmed to the stage. *(opt)* marks an optional slide. Counts are main-deck slides, appendix excluded. No style puts a content slide on a dark ground by default; an outline that picks a dark content variant (`quote/pair`, `stat-hero/dark`, `statement/dark`) for emphasis keeps it away from other dark or red slides, and wherever two dark or red grounds would meet, one slide switches to a light variant (Composition §5).
+The deck types follow the sales phases and stages in `knowledge/sales-process/sales-process-icp.md`. Every structure keeps the reference narrative: problem → solution → proof → decision → appendix, trimmed to the stage. *(opt)* marks an optional slide. Counts are main-deck slides, appendix excluded. The outline also gives each slide its theme (the style's light base, Black or Red) and, for photo slides, the photo side, following the rhythm rules in `../Presentations.md`: never two Black or Red slides in a row, never two photo slides in a row.
 
 | Structure | Sales phase (stages) | Reader | Slides |
 | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ The deck types follow the sales phases and stages in `knowledge/sales-process/sa
 2. `statement` · the problem in their words (or `quote` from the front line)
 3. `stat-trio` · what the problem costs, or the product's three numbers
 4. `photo-split` · the locker in a setting like theirs
-5. `case-study` · one peer proof *(opt: `logo-strip` instead)*
+5. `case-study` · one peer proof *(opt: `quote/trio` instead)*
 6. `compare-2` · before and after *(opt)*
 7. `closing` · ask for the discovery meeting or site walk
 
@@ -29,28 +29,28 @@ The deck types follow the sales phases and stages in `knowledge/sales-process/sa
 
 1. `cover`
 2. `agenda` *(opt)*
-3. `section-opener` · The problem
+3. `section` · The problem
 4. `quote` · what we hear from the front line
 5. `statement` · the hidden cost
 6. `stat-trio` · the cost drivers, sized
-7. `section-opener` · The solution
+7. `section` · The solution
 8. `process-3` · how a shift works with the locker
 9. `feature-3` · why it works: three pillars
 10. `product` · the unit and its three facts *(opt)*
-11. `section-opener` · The proof
+11. `section` · The proof
 12. `compare-2/bars` · results from live sites
 13. `case-study` · the closest peer *(opt: a second case study)*
-14. `table/qa` · the objections they will raise *(opt)*
+14. `table` · the objections they will raise, with answers *(opt)*
 15. `closing` · the next step
-16. Appendix: `section-opener/default`, then `table`, `stat-hero`, `case-study`, `feature-6` as needed
+16. Appendix: `section/minimal`, then `table`, `stat`, `case-study`, `feature-6` as needed
 
 ## `exec-summary` (5–7)
 
 1. `cover`
 2. `statement` · the one-line problem and its cost
-3. `stat-hero` · the number that matters to this sponsor
+3. `stat` · the number that matters to this sponsor
 4. `feature-3` · what changes: three outcomes
-5. `logo-strip` · who already runs it *(opt)*
+5. `quote/trio` · who already runs it, in their words *(opt)*
 6. `timeline-5` · the path to a decision *(opt)*
 7. `closing` · the decision or meeting asked for
 
@@ -62,13 +62,13 @@ The deck types follow the sales phases and stages in `knowledge/sales-process/sa
 4. `process-3` · pickup, return, fault
 5. `feature-6` · the full benefit set
 6. `photo-split` · installation and footprint
-7. `section-opener` · Software and IT
+7. `section` · Software and IT
 8. `feature-3` · SignifiVISION™: visibility, integrations, security
 9. `table` · specs and integrations
-10. `table/qa` · IT and security questions
+10. `table` · IT and security questions, with answers
 11. `case-study` · a customer whose IT signed off *(opt)*
 12. `closing` · the security review or technical workshop
-13. Appendix: `section-opener/default`, then `table` (detailed specs)
+13. Appendix: `section/minimal`, then `table` (detailed specs)
 
 ## `pilot-proposal` (8–10)
 
@@ -86,21 +86,21 @@ The deck types follow the sales phases and stages in `knowledge/sales-process/sa
 ## `business-case` (8–11 + appendix)
 
 1. `cover`
-2. `stat-hero` · the yearly cost today, at their scale
+2. `stat` · the yearly cost today, at their scale
 3. `stat-trio` · the three recurring cost drivers
 4. `compare-2/bars` · pilot results against the baseline
-5. `stat-trio/stacked` · payback, IRR, net saving
+5. `stat-trio/photo` · payback, IRR, net saving
 6. `table` · the assumptions behind the model
 7. `timeline-5` · the rollout plan
 8. `feature-3` · what is included: hardware, software, service *(opt)*
 9. `quote` · the pilot store's manager *(opt)*
-10. `table/qa` · procurement questions *(opt)*
+10. `table` · procurement questions, with answers *(opt)*
 11. `closing` · the contract decision
-12. Appendix: `section-opener/default`, then `table` (per-site model), `stat-hero` (sensitivities)
+12. Appendix: `section/minimal`, then `table` (per-site model), `stat` (sensitivities)
 
 ## `case-study` (4–6)
 
-1. `section-opener/photo` or `cover` · the customer and their operation
+1. `section/image` or `cover` · the customer and their operation
 2. `case-study` · challenge, solution, result
 3. `stat-trio` · the results in numbers
 4. `quote` · the customer in their words

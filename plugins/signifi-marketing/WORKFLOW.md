@@ -79,7 +79,7 @@ Every command, procedure and agent follows these. Other files point here instead
 - Fill in: the objective, and whether the piece informs or persuades; one reader (role, segment, sales stage, their tension); think / feel / do; one message with up to three proofs; the value lever the piece pulls; the reviewers (see Rules); public, sales-only or internal; format; mandatories; approver.
 - Nothing is drafted until the brief passes its self-check and the user approves it.
 
-**1. Outline (lead, writer).** For decks and anything over two pages, the lead drafts `outline.md` from the reference deck's narrative (problem → solution → proof → decision → appendix), trimmed to the stage. Decks start from the structure and style the brief names: `brand/slides/STRUCTURES.md` maps each sales phase to a structure and its length, and every slide carries a layout ID from `brand/slides/LAYOUTS.md`.
+**1. Outline (lead, writer).** For decks and anything over two pages, the lead drafts `outline.md` from the reference deck's narrative (problem → solution → proof → decision → appendix), trimmed to the stage. Decks start from the structure and style the brief names: `brand/slides/STRUCTURES.md` maps each sales phase to a structure and its length, and every slide carries a layout ID from `brand/slides/LAYOUTS.md` and a theme (`brand/Presentations.md`).
 
 The writer checks it against the messaging guide: the lead pillars for the audience and the scenario rules. The lead then freezes it.
 

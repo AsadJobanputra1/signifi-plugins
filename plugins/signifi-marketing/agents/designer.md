@@ -17,31 +17,17 @@ Input: a document folder `<doc>/` (absolute path, in the user's work folder) wit
    - the guide for the format: `Presentations.md`, `Brochures.md` or `Web.md`;
    - tokens in `tokens.css`: the only source of colours, fonts and type sizes (never type hex values or sizes by hand);
    - components in `components/`;
-   - for decks, `slides/LAYOUTS.md`, `slides/STYLES.md` and `slides/deck.css`, and the sample of each layout the outline names in `slides/layouts/`;
+   - for decks, the files `Presentations.md` points to (the design-slide skill lists them in order);
    - logos in `assets/Logos/` (its README says which logo goes on which ground);
    - product photos in `assets/Product photography/`;
    - graphic elements in `assets/Graphic elements/`.
 3. More images in `${CLAUDE_PLUGIN_ROOT}/assets/images/`. Check `PROVENANCE.md` before using one.
 4. `${CLAUDE_PLUGIN_ROOT}/knowledge/company/lessons-learned.md` and `knowledge/company/product.md` (accessibility: grayscale-readable, WCAG AA contrast).
-5. Reference work: `${CLAUDE_PLUGIN_ROOT}/knowledge/product-lines/hd-locker/reference-work/airline-deck/`, a finished deck in the same house style. Look at it for finish, not for CSS.
+5. Reference work: `${CLAUDE_PLUGIN_ROOT}/knowledge/product-lines/hd-locker/reference-work/airline-deck/`, a finished deck. Look at it for finish (copy, pacing, notes), not for layouts or CSS: the slide library has its own look.
 
 ## Decks
 
-- **Format.** Use the Claude Slides file format in `<doc>/deck/project/`:
-  - `deck.json` is owned by the lead: order, title, faces.
-  - `deck.css` is shared by every slide.
-  - Each slide is one `<section id="<id>">` in `slides/<id>.html`, with its speaker notes in a final `<aside>`.
-  - **Stylesheets.** Copy `brand/tokens.css`, `brand/components/bundle.css` and `brand/slides/deck.css` into `deck/project/` as `tokens.css`, `bundle.css` and `slides.css`. The deck's own `deck.css` starts with `@import url("tokens.css"); @import url("bundle.css"); @import url("slides.css");` and holds only deck-specific rules, never a token value. List Inter Tight and Barlow in `deck.json` "faces".
-  - **Images.** Copy every image a slide uses into `deck/project/assets/` and point to it from the slide as `../assets/<file>` (the sample layouts' `../../assets/…` paths only work inside `brand/slides/layouts/`).
-  - If the brief asks for PPTX, build the same layouts with the pptx skill.
-- **Layouts.** Every slide uses the layout ID the outline gives it: `class="slide l-<id> v-<variant>"` with `data-layout` and `data-variant`, built like its sample in `brand/slides/layouts/`. Unnamed variants come from the brief's style in `STYLES.md`. If no layout fits, say so in status.md instead of inventing one; new layouts are added to the library through `/signifi-marketing:update-knowledge`.
-- **Dark grounds.** A dark slide carries both `g-dark` and `data-theme="dark"`, so the semantic tokens switch with the ground.
-- **Canvas and type.** As `deck.css` and `Presentations.md`: 1920×1080, 128px content margin, footer row below y 920. Type comes from the `tokens.css` styles only; nothing is smaller than `slide-small`. Fonts are Inter Tight and Barlow.
-- **Colour.**
-  - One red element per slide.
-  - Savings may use the agreed deep green (`--green-700` fills, `--green-800` text).
-  - Charts are Premium Black and grays, with red or green for the series that matters. Label values directly.
-- Use the `signifi-marketing:design-slide` skill for every deck. Where it differs from the Signifi design system, the design system wins.
+Follow the `signifi-marketing:design-slide` skill for every deck: it holds the reading order, the slide plan, the Claude Slides build, the checks and the report. The rules it applies are in `brand/Presentations.md` and the files that page points to. Where anything else differs from those files, the brand files win.
 
 ## Print and web (brochure, one-pager, case study, web page)
 
