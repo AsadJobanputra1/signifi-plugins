@@ -5,6 +5,8 @@ description: "Set up or repair the Signifi marketing plugin on this machine: cho
 
 # /signifi-marketing:setup
 
+Outside Claude Code (Codex, ChatGPT), read `../../PLATFORMS.md` first: it maps the paths, tools and agent names used here.
+
 Arguments: $ARGUMENTS (optional: a folder path).
 
 Deliverables never live inside the plugin. This skill records where they go.
@@ -39,10 +41,11 @@ Deliverables never live inside the plugin. This skill records where they go.
    - Check `echo $CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS` and the `env` block of that file.
    - If it's missing, show the user the change and ask before making it: add `"CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"` under `"env"`, keeping everything else in the file.
    - Tell them to restart Claude Code afterwards.
+   - **In Codex or the ChatGPT desktop app**, skip this step. Run `python3 <plugin>/bin/install_codex_agents.py` instead: it registers the plugin's agents as Codex custom agents. Say that it has to run again after each plugin update, so the agents point at the new version.
 
 7. **Tools.** Check these and report each one as OK or missing, with how to fix it:
    - `python3 --version` (or `python --version` on Windows), for `check_claims.py`. Without it, the claims check is done by reading.
    - Chrome, for PDF export: `/Applications/Google Chrome.app` on macOS, or `chrome.exe` under Program Files on Windows.
-   - `check_claims.py` should be on PATH while the plugin is enabled. Run `check_claims.py` with no arguments; it prints its usage.
+   - `check_claims.py` should be on PATH while the plugin is enabled. Run `check_claims.py` with no arguments; it prints its usage. In Codex it isn't on PATH: run `python3 <plugin>/bin/check_claims.py`.
 
-8. **Report** in a few lines: the work folder, the repo path, agent teams on or off, the tools. Then show the next commands: `/signifi-marketing:home` (start here), `/signifi-marketing:status`, `/signifi-marketing:write-collateral`, `/signifi-marketing:messaging-guide`.
+8. **Report** in a few lines: the work folder, the repo path, agent teams on or off (in Codex: the agents registered), the tools. Then show the next commands: `/signifi-marketing:home` (start here), `/signifi-marketing:status`, `/signifi-marketing:write-collateral`, `/signifi-marketing:messaging-guide`.

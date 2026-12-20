@@ -6,6 +6,8 @@ argument-hint: "<anything; or empty for the menu>"
 
 # /signifi-marketing:home
 
+Outside Claude Code (Codex, ChatGPT), read `../../PLATFORMS.md` first: it maps the paths, tools and agent names used here.
+
 Arguments: $ARGUMENTS (any request, or nothing).
 
 This runs in the main session, so you can ask the user questions and start agent teams. Read `work_folder` from `${CLAUDE_PLUGIN_DATA}/config.json` first. If it's missing, run `/signifi-marketing:setup` before anything else.

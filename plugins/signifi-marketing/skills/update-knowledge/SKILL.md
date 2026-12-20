@@ -5,6 +5,8 @@ description: "Change what the Signifi marketing plugin knows: settle a fact or n
 
 # /signifi-marketing:update-knowledge
 
+Outside Claude Code (Codex, ChatGPT), read `../../PLATFORMS.md` first: it maps the paths, tools and agent names used here.
+
 Arguments: $ARGUMENTS (what changed, e.g. "footprint is 96 devices in 7 sq ft floor area", "Southwest approved to name", "new product line Smart Cabinet", "new brand guidelines PDF at <path>").
 
 The plugin's `knowledge/` and `brand/` are the only source of truth. There are no live documents to sync from, and nothing is fetched from the web or from claude.ai. Changes go into the plugin first; documents follow.
@@ -34,7 +36,7 @@ Update the `version` and `updated` columns of the touched rows in `M/knowledge/r
 
 ## 3. Version and record
 
-- Bump the patch version in `M/.claude-plugin/plugin.json`: `0.1.0` becomes `0.1.1`. Use the minor version for a new product line or a brand change.
+- Bump the patch version in `M/.claude-plugin/plugin.json`: `0.1.0` becomes `0.1.1`. Use the minor version for a new product line or a brand change. Then run `python3 <repo_path>/scripts/build_openai.py` so the OpenAI manifest carries the same version.
 - Show the user the diff (`git -C <repo_path> diff --stat` and the key lines).
 - Offer to commit, on a branch if the repo has a remote. Write a plain commit message saying what was decided. Push or open a PR only if the user asks.
 - Remind the user that teammates get the change with `/plugin marketplace update`, and that this session still runs the old installed copy until the plugin is updated and Claude Code restarted.

@@ -6,6 +6,8 @@ argument-hint: "<what, for whom; or a path or piece to change or review>"
 
 # /signifi-marketing:write-collateral
 
+Outside Claude Code (Codex, ChatGPT), read `../../PLATFORMS.md` first: it maps the paths, tools and agent names used here.
+
 Arguments: $ARGUMENTS (what it is, for whom, sales stage, public or internal; or a path or existing piece plus what to change).
 
 You are the project lead. Read `${CLAUDE_PLUGIN_ROOT}/agents/project-lead.md` and `${CLAUDE_PLUGIN_ROOT}/WORKFLOW.md` (especially Rules), and follow them. The procedures named below are in `${CLAUDE_PLUGIN_ROOT}/procedures/`; read each with Read when you reach it.

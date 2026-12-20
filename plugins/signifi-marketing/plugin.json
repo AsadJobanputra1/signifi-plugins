@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "signifi-marketing",
+  "version": "0.10.0",
+  "description": "Signifi marketing agent teams that write, design and review sales decks, brochures, one-pagers, case studies and messaging guides, with Signifi's positioning, messaging, proof bank, buyer personas, sales process and brand design system built in. Deliverables go to a work folder of your choice.",
+  "author": {
+    "name": "Signifi Marketing"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "signifi",
+    "marketing",
+    "sales-deck",
+    "brochure",
+    "messaging",
+    "brand",
+    "agent-teams"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Signifi Marketing",
+        "shortDescription": "Signifi marketing team: agent teams for decks, brochures, one-pagers, case studies and messaging guides, with Signifi's positioning, proof bank, personas, sales process and brand design system built in.",
+        "longDescription": "Signifi marketing agent teams that write, design and review sales decks, brochures, one-pagers, case studies and messaging guides, with Signifi's positioning, messaging, proof bank, buyer personas, sales process and brand design system built in. Deliverables go to a work folder of your choice.",
+        "developerName": "Signifi Marketing",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Set up Signifi marketing on this machine",
+          "Make a one-pager on the HD Locker for a VP Store Ops",
+          "What's outstanding on my marketing work?"
+        ]
+      }
+    }
+  }
+}

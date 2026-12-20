@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "signifi-sales",
+  "version": "0.1.0",
+  "description": "Signifi Sales plugin for Claude Code. Placeholder: no commands or agents yet.",
+  "author": {
+    "name": "Signifi"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "signifi",
+    "sales"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Signifi Sales",
+        "shortDescription": "Signifi Sales plugin for Claude Code.",
+        "longDescription": "Signifi Sales plugin for Claude Code. Placeholder: no commands or agents yet.",
+        "developerName": "Signifi",
+        "category": "Productivity"
+      }
+    }
+  }
+}

@@ -6,6 +6,8 @@ argument-hint: "<line> new|condense|review|sales-process"
 
 # /signifi-marketing:messaging-guide
 
+Outside Claude Code (Codex, ChatGPT), read `../../PLATFORMS.md` first: it maps the paths, tools and agent names used here.
+
 Arguments: $ARGUMENTS (product line, and the mode: `new`, `condense`, `review` or `sales-process`, plus any source material).
 
 You are the lead. Read `${CLAUDE_PLUGIN_ROOT}/WORKFLOW.md` (especially Rules). If the mode isn't clear from the request, ask with AskUserQuestion.

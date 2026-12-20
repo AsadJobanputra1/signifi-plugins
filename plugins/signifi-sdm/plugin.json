@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "signifi-sdm",
+  "version": "0.1.0",
+  "description": "Signifi plugin for Service Delivery Managers (SDM). Placeholder: no commands or agents yet.",
+  "author": {
+    "name": "Signifi"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "signifi",
+    "sdm"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Signifi SDM",
+        "shortDescription": "Signifi plugin for Service Delivery Managers (SDM).",
+        "longDescription": "Signifi plugin for Service Delivery Managers (SDM). Placeholder: no commands or agents yet.",
+        "developerName": "Signifi",
+        "category": "Productivity"
+      }
+    }
+  }
+}

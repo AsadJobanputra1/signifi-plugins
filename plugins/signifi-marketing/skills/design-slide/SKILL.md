@@ -6,6 +6,8 @@ user-invocable: false
 
 # Design a Signifi deck
 
+Outside Claude Code (Codex, ChatGPT), read `../../PLATFORMS.md` first: it maps the paths, tools and agent names used here.
+
 This skill is the procedure. The rules are in the brand files below and nowhere else: when this skill and a brand file seem to differ, the brand file wins. The brand is already supplied: never ask for colors, fonts or a logo.
 
 ## 1. Read, in this order

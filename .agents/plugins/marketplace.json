@@ -1,0 +1,56 @@
+{
+  "name": "signifi-plugins",
+  "interface": {
+    "displayName": "Signifi Plugins"
+  },
+  "plugins": [
+    {
+      "name": "signifi-marketing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/signifi-marketing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "signifi-sales",
+      "source": {
+        "source": "local",
+        "path": "./plugins/signifi-sales"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "signifi-support",
+      "source": {
+        "source": "local",
+        "path": "./plugins/signifi-support"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "signifi-sdm",
+      "source": {
+        "source": "local",
+        "path": "./plugins/signifi-sdm"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

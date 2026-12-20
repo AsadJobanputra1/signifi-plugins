@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "signifi-support",
+  "version": "0.1.0",
+  "description": "Signifi Support plugin for Claude Code. Placeholder: no commands or agents yet.",
+  "author": {
+    "name": "Signifi"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "signifi",
+    "support"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Signifi Support",
+        "shortDescription": "Signifi Support plugin for Claude Code.",
+        "longDescription": "Signifi Support plugin for Claude Code. Placeholder: no commands or agents yet.",
+        "developerName": "Signifi",
+        "category": "Productivity"
+      }
+    }
+  }
+}
