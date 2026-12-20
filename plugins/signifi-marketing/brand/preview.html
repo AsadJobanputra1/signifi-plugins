@@ -333,8 +333,9 @@ body { margin: 0; }
       <div class="bp-section__head">
         <span class="label bp-eyebrow">slides/layouts</span>
         <h2 class="web-h1">Presentation</h2>
-        <p class="web-body bp-lede">Every slide layout at 1920 × 1080, grouped by layout. Select one to see it large.</p>
+        <p class="web-body bp-lede">Every slide layout at 1920 × 1080, grouped by layout. Select one to see it large. <b>Theme</b> shows the slides as a deck would: each in its suggested theme on a White or Warm White base, or all in one theme. <b>Photo</b> moves the photo on every photo slide. Pick a <b>Style</b> to see its default variants, and a <b>Structure</b> to see a whole deck in order. The rules behind it are in <code>Presentations.md</code>.</p>
       </div>
+      <div class="bp-toolbar" id="bp-view-bar"></div>
       <div class="bp-toolbar" id="bp-style-bar" hidden></div>
       <div class="bp-deck" id="bp-deck" hidden></div>
       <div id="bp-slides"></div>
@@ -731,6 +732,43 @@ async function renderComponents() {
 }
 
 /* ---------- slides ---------- */
+// Theme and photo side, applied inside every slide frame (Presentations.md: Themes, Photo slides)
+state.slideView = { theme: "suggested", base: "white", side: "sample" };
+const LOGO_SUFFIX = { black: "-reversed", red: "-white" };
+function applySlideView(doc) {
+  const s = doc && doc.querySelector("section.slide"); if (!s) return;
+  const v = state.slideView;
+  if (!("sideSample" in s.dataset)) s.dataset.sideSample = s.classList.contains("photo-left") ? "left" : "right";
+  const suggest = s.dataset.suggest || "light";
+  const t = v.theme === "suggested" ? (suggest === "light" ? v.base : suggest) : v.theme;
+  s.classList.remove("t-white", "t-warm", "t-black", "t-red"); s.classList.add("t-" + t);
+  s.setAttribute("data-theme", t === "black" ? "dark" : "light");
+  s.querySelectorAll("img.slide-logo, img.cover-logo, img.cl-logo").forEach((img) => {
+    const m = img.getAttribute("src").match(/^(.*\/)(signifi-logo(?:-tagline)?)(?:-white|-reversed)?\.svg$/);
+    if (m) img.setAttribute("src", m[1] + m[2] + (LOGO_SUFFIX[t] || "") + ".svg");
+  });
+  if (s.querySelector(":scope > .side-photo")) s.classList.toggle("photo-left", (v.side === "sample" ? s.dataset.sideSample : v.side) === "left");
+}
+function applySlideViewAll() {
+  for (const f of state.frames) if (f.classList.contains("bp-canvas") && f.isConnected) applySlideView(f.contentDocument);
+}
+function renderViewBar() {
+  const bar = $("#bp-view-bar"); bar.replaceChildren();
+  const seg = (label, opts, current, onPick) => {
+    const s = h("div", { class: "bp-seg" });
+    opts.forEach((o) => s.append(h("button", { type: "button", "aria-pressed": String(o.v === current), onclick: (e) => {
+      s.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b === e.currentTarget)));
+      onPick(o.v); applySlideViewAll();
+    } }, o.t)));
+    bar.append(h("div", { class: "bp-pick" }, h("span", { class: "label bp-muted" }, label), s));
+  };
+  const v = state.slideView;
+  seg("Theme", [
+    { v: "suggested:white", t: "Suggested, White base" }, { v: "suggested:warm", t: "Suggested, Warm White base" },
+    { v: "white", t: "White" }, { v: "warm", t: "Warm White" }, { v: "black", t: "Black" }, { v: "red", t: "Red" },
+  ], "suggested:white", (val) => { const [th, base] = val.split(":"); v.theme = th; if (base) v.base = base; });
+  seg("Photo", [{ v: "sample", t: "As sampled" }, { v: "right", t: "Right" }, { v: "left", t: "Left" }], "sample", (val) => { v.side = val; });
+}
 function scaleStage(stage) {
   const canvas = stage.querySelector(".bp-canvas"); if (!canvas) return;
   const ro = new ResizeObserver(() => { canvas.style.transform = `scale(${stage.clientWidth / 1920})`; });
@@ -744,7 +782,7 @@ function slideThumb(it, label, extra = {}) {
   const stage = h("div", { class: "bp-stage" });
   const iframe = h("iframe", { class: "bp-canvas", title: label, loading: "lazy", tabindex: "-1" });
   iframe.srcdoc = slideDoc(it.html, layoutsUrl, deck);
-  wireFrame(iframe); stage.append(iframe); scaleStage(stage);
+  wireFrame(iframe, applySlideView); stage.append(iframe); scaleStage(stage);
   return h("button", { class: "bp-thumb", type: "button", ...extra, onclick: () => openSlide(it, layoutsUrl, deck, label) }, stage, h("span", {}, label));
 }
 async function renderSlides() {
@@ -754,6 +792,7 @@ async function renderSlides() {
   if (!files.length) { root.append(h("div", { class: "bp-empty" }, "No slide layouts yet. They will appear here once brand/slides/layouts/ has *.html files.")); return; }
   const deck = "slides/deck.css" in DATA.css ? "slides/deck.css" : null;
   state.slideCtx = { layoutsUrl, deck };
+  renderViewBar();
   const groups = new Map();
   for (const f of files) {
     const html = f.html; if (html == null) continue;
@@ -783,7 +822,7 @@ function openSlide(it, layoutsUrl, deckUrl, label = it.label) {
   const stage = $("#bp-modal-stage"); stage.replaceChildren();
   const iframe = h("iframe", { class: "bp-canvas", title: label });
   iframe.srcdoc = slideDoc(it.html, layoutsUrl, deckUrl);
-  wireFrame(iframe); stage.append(iframe);
+  wireFrame(iframe, applySlideView); stage.append(iframe);
   $("#bp-modal-title").textContent = label;
   $("#bp-modal").showModal();
   requestAnimationFrame(() => { iframe.style.transform = `scale(${stage.clientWidth / 1920})`; });

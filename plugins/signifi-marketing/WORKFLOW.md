@@ -83,7 +83,7 @@ Every command, procedure and agent follows these. Other files point here instead
 
 The writer checks it against the messaging guide: the lead pillars for the audience and the scenario rules. The lead then freezes it.
 
-**2. Draft (writer, designer in parallel).** The writer writes `copy.md` and messages `design` section by section. The designer sets up the layout from the design system and the reference patterns and builds each section as its copy lands.
+**2. Draft (writer, designer in parallel).** The writer writes `copy.md` and messages `design` section by section. The designer sets up the layout from the design system and the slide library and builds each section as its copy lands.
 
 **3. Gate A: claims check (lead).** Run `check_claims.py <work>/<slug>/copy.md`. Every number must be in `knowledge/company/proof-bank.md` with its caveat, or be an `[add: …]` placeholder. Fix before review.
 

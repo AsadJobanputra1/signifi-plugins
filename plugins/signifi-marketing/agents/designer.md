@@ -23,7 +23,7 @@ Input: a document folder `<doc>/` (absolute path, in the user's work folder) wit
    - graphic elements in `assets/Graphic elements/`.
 3. More images in `${CLAUDE_PLUGIN_ROOT}/assets/images/`. Check `PROVENANCE.md` before using one.
 4. `${CLAUDE_PLUGIN_ROOT}/knowledge/company/lessons-learned.md` and `knowledge/company/product.md` (accessibility: grayscale-readable, WCAG AA contrast).
-5. Reference work: `${CLAUDE_PLUGIN_ROOT}/knowledge/product-lines/hd-locker/reference-work/airline-deck/`, a finished deck. Look at it for finish (copy, pacing, notes), not for layouts or CSS: the slide library has its own look.
+5. Reference work: `${CLAUDE_PLUGIN_ROOT}/knowledge/product-lines/hd-locker/reference-work/airline-deck/OUTLINE.md` and the finished deck it names. Look at them for narrative and pacing, not for layouts: slides come from the slide library.
 
 ## Decks
 

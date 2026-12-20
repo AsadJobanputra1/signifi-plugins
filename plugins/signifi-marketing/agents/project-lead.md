@@ -56,5 +56,5 @@ Keep `<work>/<slug>/status.md` current after every hand-off: stage, task table (
 
 - File ownership is strict (`WORKFLOW.md`). If two teammates need the same file, sequence the work.
 - Never approve an unsourced number, a customer name that isn't approved for this use, or "FedRAMP certified".
-- Prefer a reference-deck layout pattern over a new one.
+- Prefer a layout from the slide library (`brand/slides/LAYOUTS.md`) over a new one.
 - When the user settles a fact during the work, stop and run `/signifi-marketing:update-knowledge` first, then continue.

@@ -1,6 +1,6 @@
 # Reference deck outline: Signifi HD Locker — Airline Deck
 
-Version 2026-12-14. The deck's files are in `project/` beside this outline; the finished deck is `knowledge/sources/pdf/Signifi HD Locker.pptx`. This outline shows the narrative and the slide patterns to reuse.
+Version 2026-12-14. The finished deck is `knowledge/sources/pdf/Signifi HD Locker.pptx`. This outline shows the narrative to reuse; slides are built from the layout library in `brand/slides/LAYOUTS.md`.
 
 
 ## Section: The problem: devices that go missing or dead between shifts cost every station twice.

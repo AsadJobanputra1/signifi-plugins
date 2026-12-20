@@ -12,6 +12,7 @@ The deck guide: every rule for Signifi slides lives here or in the files this pa
 | Rules for every format: one idea per view, groups, whitespace, hierarchy, imagery | `Composition.md` |
 | Logo files, color, type, the graphic element | `README.md` |
 | How to build and check a deck, step by step | the `design-slide` skill |
+| What the slides look like: every layout, in any theme, photo on either side, and whole decks by style and structure | `preview.html`, section Presentation (open it from disk; rebuild its data with `python3 bin/build_brand_preview.py` after any change) |
 
 A brief picks one structure and one style.
 

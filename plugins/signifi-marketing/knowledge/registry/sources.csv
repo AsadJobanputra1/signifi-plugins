@@ -2,7 +2,7 @@ id,name,kind,product_line,path,version,updated,owner,notes
 SRC-001,Signifi High-Density Locker Messaging Guide,messaging-guide,hd-locker,knowledge/product-lines/hd-locker/messaging-guide.md,2026-12-16,2026-12-16,Asad,Canonical guide; positioning | pillars | scenarios | quotes | proof bank
 SRC-002,Signifi Device Management – Sales Process & ICP Assumptions,sales-process,all,knowledge/sales-process/sales-process-icp.md,2026-12-14,2026-12-14,Asad,Every line is an assumption until confirmed
 SRC-003,Signifi Design System,design-system,all,brand/,2026-12-19,2026-12-19,Asad,Brand Guidelines v1.0 (Oct 2026) as tokens.css | guides | components | slide layouts and themes | logos | photos; fonts Inter Tight + Barlow
-SRC-004,Signifi HD Locker — Airline Deck,reference-work,hd-locker,knowledge/product-lines/hd-locker/reference-work/airline-deck/,2026-12-14,2026-12-14,Asad,Claude Slides project files + OUTLINE.md; PPTX in knowledge/sources/pdf/
+SRC-004,Signifi HD Locker — Airline Deck,reference-work,hd-locker,knowledge/product-lines/hd-locker/reference-work/airline-deck/,2026-12-14,2026-12-14,Asad,OUTLINE.md (narrative); the finished deck is the PPTX in knowledge/sources/pdf/
 SRC-005,Proof bank,proof-bank,all,knowledge/company/proof-bank.md,2026-12-15,2026-12-16,Asad,The only numbers any document may use; open conflicts at the bottom
 SRC-006,Messaging summary,messaging,all,knowledge/company/messaging.md,2026-12-15,2026-12-15,Asad,Short version of each line's guide: HD Locker and Refrigerated BOPIS Locker
 SRC-007,Audiences and buying committee,audiences,all,knowledge/company/audiences.md,2026-12-15,2026-12-15,Asad,Segments A–F and committee roles mapped to personas
